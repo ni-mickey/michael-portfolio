@@ -16,9 +16,6 @@ A modern, responsive portfolio website showcasing software development projects,
 - Links to GitHub profile and featured projects
 - No framework, build step or paid dependency required
 
-## Run locally
-Open `index.html` in a browser. The site is a static website and does not require a package installation or build command.
-
 ## Deploy with Netlify
 1. Sign in to Netlify.
 2. Choose **Add new project** → **Import an existing project**.
